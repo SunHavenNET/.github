@@ -29,7 +29,7 @@ SunHaven ist ein modernes Minecraft-Netzwerk mit eigenem Tech-Stack, klarer Arch
 
 - Java, Kotlin
 - Gradle
-- Paper, Velocity
+- Folia, Minestom, Velocity
 - Interne Tools und Management-Systeme
 
 ## Links
