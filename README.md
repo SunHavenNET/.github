@@ -1,7 +1,6 @@
 # 🌞 SunHaven.net – Minecraft Network
 
-Willkommen im offiziellen GitHub-Repository von **SunHaven.net**, einem innovativen Minecraft Netzwerk mit eigenen Features, Systemen und aktiver Community.  
-Unser Ziel: ein moderner, qualitativer Server mit Fokus auf Spielerlebnis, Performance & einzigartigen Gameplay-Mechaniken.
+SunHaven ist ein modernes Minecraft-Netzwerk mit eigenem Tech-Stack, klarer Architektur und Fokus auf Performance, Qualität und langfristige Weiterentwicklung.
 
 ---
 
@@ -54,8 +53,8 @@ SunHaven soll ein langfristiges & skalierbares Netzwerk werden:
 
 ## 📬 Kontakt & Socials
 
-🌍 Website (bald online): **https://www.SunHaven.net**  
-💬 Discord: **https://dsc.gg/sunhaven**  
+- Website: [https://www.sunhaven.net](https://www.sunhaven.net)
+- Discord: [https://dsc.gg/sunhaven](https://dsc.gg/sunhaven)
 📦 GitHub: Du bist schon hier 👀  
 
 
